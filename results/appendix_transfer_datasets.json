@@ -1,0 +1,234 @@
+{
+ "metric": "em70",
+ "unit": "fraction",
+ "split": "development",
+ "backbone": "BGE",
+ "n_seeds": 3,
+ "records": [
+  {
+   "trained_on": null,
+   "target": "hotpotqa",
+   "system": "MMR",
+   "calibrator": "off",
+   "em70": 0.8037812288993923
+  },
+  {
+   "trained_on": "hotpotqa",
+   "target": "hotpotqa",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.8620301598019355,
+   "retention_of_gain_over_mmr": 1.0
+  },
+  {
+   "trained_on": "hotpotqa",
+   "target": "hotpotqa",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.8742741390952059,
+   "retention_of_gain_over_mmr": 1.0
+  },
+  {
+   "trained_on": "2wiki",
+   "target": "hotpotqa",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.8410533423362593,
+   "retention_of_gain_over_mmr": 0.6398763523956733,
+   "minus_native": {
+    "point": -0.020977,
+    "ci_low": -0.027945,
+    "ci_high": -0.016267
+   }
+  },
+  {
+   "trained_on": "2wiki",
+   "target": "hotpotqa",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.8446995273463875,
+   "retention_of_gain_over_mmr": 0.5804597701149423,
+   "minus_native": {
+    "point": -0.029575,
+    "ci_low": -0.03902,
+    "ci_high": -0.022876
+   }
+  },
+  {
+   "trained_on": "musique",
+   "target": "hotpotqa",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.8333558406482107,
+   "retention_of_gain_over_mmr": 0.50772797527048,
+   "minus_native": {
+    "point": -0.028674,
+    "ci_low": -0.037758,
+    "ci_high": -0.022112
+   }
+  },
+  {
+   "trained_on": "musique",
+   "target": "hotpotqa",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.8360117038037361,
+   "retention_of_gain_over_mmr": 0.4572158365261804,
+   "minus_native": {
+    "point": -0.038262,
+    "ci_low": -0.048704,
+    "ci_high": -0.030684
+   }
+  },
+  {
+   "trained_on": null,
+   "target": "2wiki",
+   "system": "MMR",
+   "calibrator": "off",
+   "em70": 0.5514472010178118
+  },
+  {
+   "trained_on": "hotpotqa",
+   "target": "2wiki",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.6294264206955046,
+   "retention_of_gain_over_mmr": 0.718086404686354,
+   "minus_native": {
+    "point": -0.030614,
+    "ci_low": -0.034404,
+    "ci_high": -0.027298
+   }
+  },
+  {
+   "trained_on": "hotpotqa",
+   "target": "2wiki",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.6482188295165394,
+   "retention_of_gain_over_mmr": 0.6080946035976019,
+   "minus_native": {
+    "point": -0.062367,
+    "ci_low": -0.067912,
+    "ci_high": -0.054531
+   }
+  },
+  {
+   "trained_on": "2wiki",
+   "target": "2wiki",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.6600402883799832,
+   "retention_of_gain_over_mmr": 1.0
+  },
+  {
+   "trained_on": "2wiki",
+   "target": "2wiki",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.7105863019508056,
+   "retention_of_gain_over_mmr": 1.0
+  },
+  {
+   "trained_on": "musique",
+   "target": "2wiki",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.6195663698049194,
+   "retention_of_gain_over_mmr": 0.62728825970222,
+   "minus_native": {
+    "point": -0.040474,
+    "ci_low": -0.047735,
+    "ci_high": -0.035335
+   }
+  },
+  {
+   "trained_on": "musique",
+   "target": "2wiki",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.620706106870229,
+   "retention_of_gain_over_mmr": 0.4352098600932712,
+   "minus_native": {
+    "point": -0.08988,
+    "ci_low": -0.09509,
+    "ci_high": -0.084478
+   }
+  },
+  {
+   "trained_on": null,
+   "target": "musique",
+   "system": "MMR",
+   "calibrator": "off",
+   "em70": 0.4067025237898221
+  },
+  {
+   "trained_on": "hotpotqa",
+   "target": "musique",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.429733829816577,
+   "retention_of_gain_over_mmr": 1.0308641975308637,
+   "minus_native": {
+    "point": 0.00069,
+    "ci_low": -0.006994,
+    "ci_high": 0.008647
+   }
+  },
+  {
+   "trained_on": "hotpotqa",
+   "target": "musique",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.43387119018066467,
+   "retention_of_gain_over_mmr": 0.9425837320574154,
+   "minus_native": {
+    "point": -0.001655,
+    "ci_low": -0.012182,
+    "ci_high": 0.00892
+   }
+  },
+  {
+   "trained_on": "2wiki",
+   "target": "musique",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.42297614122190047,
+   "retention_of_gain_over_mmr": 0.728395061728398,
+   "minus_native": {
+    "point": -0.006068,
+    "ci_low": -0.015211,
+    "ci_high": 0.002955
+   }
+  },
+  {
+   "trained_on": "2wiki",
+   "target": "musique",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.4262860295131706,
+   "retention_of_gain_over_mmr": 0.6794258373205746,
+   "minus_native": {
+    "point": -0.00924,
+    "ci_low": -0.019084,
+    "ci_high": 0.000634
+   }
+  },
+  {
+   "trained_on": "musique",
+   "target": "musique",
+   "system": "Selector",
+   "calibrator": "off",
+   "em70": 0.4290442697558957,
+   "retention_of_gain_over_mmr": 1.0
+  },
+  {
+   "trained_on": "musique",
+   "target": "musique",
+   "system": "Selector and F_Delta",
+   "calibrator": "on",
+   "em70": 0.4355261343262998,
+   "retention_of_gain_over_mmr": 1.0
+  }
+ ]
+}

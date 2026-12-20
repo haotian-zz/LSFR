@@ -1,0 +1,200 @@
+{
+ "metric": "pr20",
+ "unit": "fraction",
+ "split": "development",
+ "states": "partial: C0 holds some but not all gold documents; zero: none; complete: all",
+ "records": [
+  {
+   "backbone": "BGE",
+   "system": "Top-70 (BGE)",
+   "dataset": "hotpotqa",
+   "n_seeds": 1,
+   "n_complete": 5455,
+   "n_partial": 1866,
+   "n_zero": 84,
+   "pr20_partial": 0.10932475884244373,
+   "pr20_zero": 0.07738095238095238
+  },
+  {
+   "backbone": "BGE",
+   "system": "Top-70 (BGE)",
+   "dataset": "2wiki",
+   "n_seeds": 1,
+   "n_complete": 5592,
+   "n_partial": 6928,
+   "n_zero": 56,
+   "pr20_partial": 0.03175519630484989,
+   "pr20_zero": 0.14285714285714285
+  },
+  {
+   "backbone": "BGE",
+   "system": "Top-70 (BGE)",
+   "dataset": "musique",
+   "n_seeds": 1,
+   "n_complete": 780,
+   "n_partial": 1500,
+   "n_zero": 137,
+   "pr20_partial": 0.08566666666666667,
+   "pr20_zero": 0.06690997566909976
+  },
+  {
+   "backbone": "BGE",
+   "system": "LSFR (BGE)",
+   "dataset": "hotpotqa",
+   "n_seeds": 3,
+   "n_complete": 5455,
+   "n_partial": 1866,
+   "n_zero": 84,
+   "pr20_partial": 0.5441229010360843,
+   "pr20_partial_by_seed": {
+    "13": 0.5423365487674169,
+    "42": 0.5423365487674169,
+    "87": 0.5476956055734191
+   },
+   "pr20_zero": 0.14484126984126985,
+   "pr20_zero_by_seed": {
+    "13": 0.15476190476190477,
+    "42": 0.13690476190476192,
+    "87": 0.14285714285714285
+   }
+  },
+  {
+   "backbone": "BGE",
+   "system": "LSFR (BGE)",
+   "dataset": "2wiki",
+   "n_seeds": 3,
+   "n_complete": 5592,
+   "n_partial": 6928,
+   "n_zero": 56,
+   "pr20_partial": 0.5637750192455734,
+   "pr20_partial_by_seed": {
+    "13": 0.5674557351809083,
+    "42": 0.5647132409545804,
+    "87": 0.5591560816012316
+   },
+   "pr20_zero": 0.12797619047619047,
+   "pr20_zero_by_seed": {
+    "13": 0.11607142857142858,
+    "42": 0.13392857142857142,
+    "87": 0.13392857142857142
+   }
+  },
+  {
+   "backbone": "BGE",
+   "system": "LSFR (BGE)",
+   "dataset": "musique",
+   "n_seeds": 3,
+   "n_complete": 780,
+   "n_partial": 1500,
+   "n_zero": 137,
+   "pr20_partial": 0.21803703703703703,
+   "pr20_partial_by_seed": {
+    "13": 0.20511111111111108,
+    "42": 0.21866666666666668,
+    "87": 0.23033333333333333
+   },
+   "pr20_zero": 0.05454176804541768,
+   "pr20_zero_by_seed": {
+    "13": 0.0559610705596107,
+    "42": 0.05961070559610705,
+    "87": 0.04805352798053528
+   }
+  },
+  {
+   "backbone": "MPNet",
+   "system": "Top-70 (MPNet)",
+   "dataset": "hotpotqa",
+   "n_seeds": 1,
+   "n_complete": 3027,
+   "n_partial": 3579,
+   "n_zero": 799,
+   "pr20_partial": 0.06510198379435597,
+   "pr20_zero": 0.07259073842302878
+  },
+  {
+   "backbone": "MPNet",
+   "system": "Top-70 (MPNet)",
+   "dataset": "2wiki",
+   "n_seeds": 1,
+   "n_complete": 3155,
+   "n_partial": 7812,
+   "n_zero": 1609,
+   "pr20_partial": 0.04520822665983956,
+   "pr20_zero": 0.06525792417650715
+  },
+  {
+   "backbone": "MPNet",
+   "system": "Top-70 (MPNet)",
+   "dataset": "musique",
+   "n_seeds": 1,
+   "n_complete": 430,
+   "n_partial": 1606,
+   "n_zero": 381,
+   "pr20_partial": 0.05790784557907846,
+   "pr20_zero": 0.08070866141732283
+  },
+  {
+   "backbone": "MPNet",
+   "system": "LSFR (MPNet)",
+   "dataset": "hotpotqa",
+   "n_seeds": 3,
+   "n_complete": 3027,
+   "n_partial": 3579,
+   "n_zero": 799,
+   "pr20_partial": 0.39266089224178075,
+   "pr20_partial_by_seed": {
+    "13": 0.4062587314892428,
+    "42": 0.38670019558535906,
+    "87": 0.38502374965074043
+   },
+   "pr20_zero": 0.20567375886524822,
+   "pr20_zero_by_seed": {
+    "13": 0.20901126408010012,
+    "42": 0.21151439299123906,
+    "87": 0.1964956195244055
+   }
+  },
+  {
+   "backbone": "MPNet",
+   "system": "LSFR (MPNet)",
+   "dataset": "2wiki",
+   "n_seeds": 3,
+   "n_complete": 3155,
+   "n_partial": 7812,
+   "n_zero": 1609,
+   "pr20_partial": 0.35479604027991124,
+   "pr20_partial_by_seed": {
+    "13": 0.3475209080047789,
+    "42": 0.3571641918416112,
+    "87": 0.35970302099334356
+   },
+   "pr20_zero": 0.39651957737725296,
+   "pr20_zero_by_seed": {
+    "13": 0.394188937228092,
+    "42": 0.39993784959602235,
+    "87": 0.3954319453076445
+   }
+  },
+  {
+   "backbone": "MPNet",
+   "system": "LSFR (MPNet)",
+   "dataset": "musique",
+   "n_seeds": 3,
+   "n_complete": 430,
+   "n_partial": 1606,
+   "n_zero": 381,
+   "pr20_partial": 0.2093538120935381,
+   "pr20_partial_by_seed": {
+    "13": 0.2046492320464923,
+    "42": 0.21315898713158987,
+    "87": 0.21025321710253214
+   },
+   "pr20_zero": 0.16768737241178186,
+   "pr20_zero_by_seed": {
+    "13": 0.17038495188101485,
+    "42": 0.1668853893263342,
+    "87": 0.16579177602799652
+   }
+  }
+ ]
+}

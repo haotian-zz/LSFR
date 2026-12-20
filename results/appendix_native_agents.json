@@ -1,0 +1,105 @@
+{
+ "unit": "fraction",
+ "split": "200 timing questions per development set",
+ "records": [
+  {
+   "agent": "Search-R1",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.74,
+   "mean_documents": 5.83,
+   "mean_searches": 2.645,
+   "fraction_reached_max_searches": 0.0,
+   "two_pass_em70_same_questions": 0.845
+  },
+  {
+   "agent": "Search-R1",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.835,
+   "mean_documents": 7.41,
+   "mean_searches": 3.1,
+   "fraction_reached_max_searches": 0.0,
+   "two_pass_em70_same_questions": 0.71
+  },
+  {
+   "agent": "Search-R1",
+   "dataset": "musique",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.435,
+   "mean_documents": 7.435,
+   "mean_searches": 3.21,
+   "fraction_reached_max_searches": 0.0,
+   "two_pass_em70_same_questions": 0.465
+  },
+  {
+   "agent": "ReSearch",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.695,
+   "mean_documents": 10.35,
+   "mean_searches": 2.585,
+   "fraction_reached_max_searches": 0.015,
+   "two_pass_em70_same_questions": 0.73
+  },
+  {
+   "agent": "ReSearch",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.875,
+   "mean_documents": 12.73,
+   "mean_searches": 3.135,
+   "fraction_reached_max_searches": 0.01,
+   "two_pass_em70_same_questions": 0.69
+  },
+  {
+   "agent": "ReSearch",
+   "dataset": "musique",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.43,
+   "mean_documents": 12.56,
+   "mean_searches": 3.215,
+   "fraction_reached_max_searches": 0.045,
+   "two_pass_em70_same_questions": 0.38
+  },
+  {
+   "agent": "IRCoT",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.54,
+   "mean_documents": 13.175,
+   "mean_searches": 7.02,
+   "fraction_reached_max_searches": 0.825,
+   "two_pass_em70_same_questions": 0.78
+  },
+  {
+   "agent": "IRCoT",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.515,
+   "mean_documents": 13.25,
+   "mean_searches": 7.32,
+   "fraction_reached_max_searches": 0.875,
+   "two_pass_em70_same_questions": 0.57
+  },
+  {
+   "agent": "IRCoT",
+   "dataset": "musique",
+   "n_questions": 200,
+   "max_searches": 8,
+   "native_complete": 0.15,
+   "mean_documents": 14.66,
+   "mean_searches": 6.195,
+   "fraction_reached_max_searches": 0.68,
+   "two_pass_em70_same_questions": 0.24
+  }
+ ]
+}

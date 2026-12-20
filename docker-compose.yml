@@ -1,0 +1,51 @@
+# One-command entry points. Everything large (datasets, indexes, weights,
+# model cache, outputs) is kept in ./workspace on the host.
+#
+#   docker compose run --rm smoke        # CPU, no dataset download
+#   docker compose run --rm tables       # print every table of the paper
+#   docker compose run --rm reproduce    # GPU: data -> index -> retrieval -> scores
+#
+# LSFR_WEIGHTS_URL points the weight download at a mirror (see README).
+
+x-lsfr: &lsfr
+  build: .
+  image: lsfr:latest
+  volumes:
+    - ./workspace:/workspace
+  environment:
+    LSFR_WEIGHTS_URL: ${LSFR_WEIGHTS_URL:-}
+    ENCODER: ${ENCODER:-bge}
+
+x-gpu: &gpu
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: 1
+            capabilities: [gpu]
+
+services:
+  lsfr:
+    <<: *lsfr
+
+  tables:
+    <<: *lsfr
+    entrypoint: ["python", "scripts/make_tables.py"]
+
+  test:
+    <<: *lsfr
+    entrypoint: ["python", "-m", "pytest", "-q"]
+
+  smoke:
+    <<: *lsfr
+    entrypoint: ["python", "scripts/smoke.py"]
+
+  reproduce:
+    <<: [*lsfr, *gpu]
+    entrypoint: ["bash", "scripts/reproduce.sh"]
+    command: ["musique"]
+
+  shell:
+    <<: [*lsfr, *gpu]
+    entrypoint: ["bash"]

@@ -1,0 +1,127 @@
+{
+ "metric": "answer_f1",
+ "unit": "fraction",
+ "split": "200 timing questions per development set",
+ "records": [
+  {
+   "system": "Top-70 (BGE)",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.5784000721500722
+  },
+  {
+   "system": "Top-70 (BGE)",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.40286951936951937
+  },
+  {
+   "system": "Top-70 (BGE)",
+   "dataset": "musique",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.22567207792207788
+  },
+  {
+   "system": "LSFR (BGE)",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "n_seeds": 3,
+   "answer_f1": 0.595096038019951,
+   "answer_f1_by_seed": {
+    "13": 0.5917309586548717,
+    "42": 0.6043738157977289,
+    "87": 0.5891833396072527
+   }
+  },
+  {
+   "system": "LSFR (BGE)",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "n_seeds": 3,
+   "answer_f1": 0.4561147093647094,
+   "answer_f1_by_seed": {
+    "13": 0.4660282495282495,
+    "42": 0.44158019758019756,
+    "87": 0.460735680985681
+   }
+  },
+  {
+   "system": "LSFR (BGE)",
+   "dataset": "musique",
+   "n_questions": 200,
+   "n_seeds": 3,
+   "answer_f1": 0.25177591390091386,
+   "answer_f1_by_seed": {
+    "13": 0.24910317460317458,
+    "42": 0.24257359307359305,
+    "87": 0.263650974025974
+   }
+  },
+  {
+   "system": "Search-R1, two-pass",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.6599498556998558
+  },
+  {
+   "system": "Search-R1, two-pass",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.47359534909534917
+  },
+  {
+   "system": "Search-R1, two-pass",
+   "dataset": "musique",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.23354184704184702
+  },
+  {
+   "system": "Search-R1, native",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.6537904040404041
+  },
+  {
+   "system": "Search-R1, native",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.5974055944055945
+  },
+  {
+   "system": "Search-R1, native",
+   "dataset": "musique",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.3863618326118326
+  },
+  {
+   "system": "ReSearch, native",
+   "dataset": "hotpotqa",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.6660284992784992
+  },
+  {
+   "system": "ReSearch, native",
+   "dataset": "2wiki",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.594579476079476
+  },
+  {
+   "system": "ReSearch, native",
+   "dataset": "musique",
+   "n_questions": 200,
+   "n_seeds": 1,
+   "answer_f1": 0.39249386724386726
+  }
+ ]
+}

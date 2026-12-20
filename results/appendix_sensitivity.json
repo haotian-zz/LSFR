@@ -1,0 +1,475 @@
+{
+ "metric": "em70",
+ "unit": "fraction",
+ "split": "validation questions (held out from the training sets)",
+ "backbone": "BGE",
+ "selector_seed": 42,
+ "L": [
+  {
+   "dataset": "hotpotqa",
+   "L": 1,
+   "calibrator": "on",
+   "em70": 0.8847531847133758
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 1,
+   "calibrator": "off",
+   "em70": 0.8777866242038217
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 2,
+   "calibrator": "on",
+   "em70": 0.8793789808917197
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 2,
+   "calibrator": "off",
+   "em70": 0.8642515923566879
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 3,
+   "calibrator": "on",
+   "em70": 0.8674363057324841
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 3,
+   "calibrator": "off",
+   "em70": 0.8507165605095541
+  },
+  {
+   "dataset": "2wiki",
+   "L": 1,
+   "calibrator": "on",
+   "em70": 0.9500501169395256
+  },
+  {
+   "dataset": "2wiki",
+   "L": 1,
+   "calibrator": "off",
+   "em70": 0.9375208820581357
+  },
+  {
+   "dataset": "2wiki",
+   "L": 2,
+   "calibrator": "on",
+   "em70": 0.94954894754427
+  },
+  {
+   "dataset": "2wiki",
+   "L": 2,
+   "calibrator": "off",
+   "em70": 0.9284998329435349
+  },
+  {
+   "dataset": "2wiki",
+   "L": 3,
+   "calibrator": "on",
+   "em70": 0.9452054794520548
+  },
+  {
+   "dataset": "2wiki",
+   "L": 3,
+   "calibrator": "off",
+   "em70": 0.920147009689275
+  },
+  {
+   "dataset": "musique",
+   "L": 1,
+   "calibrator": "on",
+   "em70": 0.48440748440748443
+  },
+  {
+   "dataset": "musique",
+   "L": 1,
+   "calibrator": "off",
+   "em70": 0.47297297297297297
+  },
+  {
+   "dataset": "musique",
+   "L": 2,
+   "calibrator": "on",
+   "em70": 0.47453222453222454
+  },
+  {
+   "dataset": "musique",
+   "L": 2,
+   "calibrator": "off",
+   "em70": 0.4584199584199584
+  },
+  {
+   "dataset": "musique",
+   "L": 3,
+   "calibrator": "on",
+   "em70": 0.47453222453222454
+  },
+  {
+   "dataset": "musique",
+   "L": 3,
+   "calibrator": "off",
+   "em70": 0.4656964656964657
+  }
+ ],
+ "K_doc": [
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 8,
+   "calibrator": "off",
+   "em70": 0.8477308917197452
+  },
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 16,
+   "calibrator": "off",
+   "em70": 0.8507165605095541
+  },
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 32,
+   "calibrator": "off",
+   "em70": 0.852906050955414
+  },
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 50,
+   "calibrator": "off",
+   "em70": 0.8527070063694268
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 8,
+   "calibrator": "off",
+   "em70": 0.9209822920147009
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 16,
+   "calibrator": "off",
+   "em70": 0.920147009689275
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 32,
+   "calibrator": "off",
+   "em70": 0.9204811226194454
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 50,
+   "calibrator": "off",
+   "em70": 0.9206481790845306
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 8,
+   "calibrator": "off",
+   "em70": 0.46153846153846156
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 16,
+   "calibrator": "off",
+   "em70": 0.4656964656964657
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 32,
+   "calibrator": "off",
+   "em70": 0.46153846153846156
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 50,
+   "calibrator": "off",
+   "em70": 0.4594594594594595
+  }
+ ],
+ "calibrator_gain_by_L": [
+  {
+   "dataset": "hotpotqa",
+   "L": 1,
+   "point": 0.006967,
+   "ci_low": 0.003636,
+   "ci_high": 0.010384
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 2,
+   "point": 0.015127,
+   "ci_low": 0.010808,
+   "ci_high": 0.019592
+  },
+  {
+   "dataset": "hotpotqa",
+   "L": 3,
+   "point": 0.01672,
+   "ci_low": 0.012234,
+   "ci_high": 0.021415
+  },
+  {
+   "dataset": "2wiki",
+   "L": 1,
+   "point": 0.012529,
+   "ci_low": 0.009343,
+   "ci_high": 0.015812
+  },
+  {
+   "dataset": "2wiki",
+   "L": 2,
+   "point": 0.021049,
+   "ci_low": 0.015069,
+   "ci_high": 0.028206
+  },
+  {
+   "dataset": "2wiki",
+   "L": 3,
+   "point": 0.025058,
+   "ci_low": 0.01838,
+   "ci_high": 0.032758
+  },
+  {
+   "dataset": "musique",
+   "L": 1,
+   "point": 0.011435,
+   "ci_low": 0.00256,
+   "ci_high": 0.028052
+  },
+  {
+   "dataset": "musique",
+   "L": 2,
+   "point": 0.016112,
+   "ci_low": 0.009772,
+   "ci_high": 0.029623
+  },
+  {
+   "dataset": "musique",
+   "L": 3,
+   "point": 0.008836,
+   "ci_low": 0.002377,
+   "ci_high": 0.019254
+  }
+ ],
+ "top70_on_validation": [
+  {
+   "dataset": "hotpotqa",
+   "n_questions": 5024,
+   "top70_em70": 0.7436305732484076
+  },
+  {
+   "dataset": "2wiki",
+   "n_questions": 5986,
+   "top70_em70": 0.808386234547277
+  },
+  {
+   "dataset": "musique",
+   "n_questions": 1924,
+   "top70_em70": 0.4085239085239085
+  }
+ ],
+ "budget_splits_no_calibrator": [
+  {
+   "dataset": "hotpotqa",
+   "k0": 30,
+   "k1": 20,
+   "calibrator": "off",
+   "em": 0.8298168789808917
+  },
+  {
+   "dataset": "hotpotqa",
+   "k0": 50,
+   "k1": 10,
+   "calibrator": "off",
+   "em": 0.830812101910828
+  },
+  {
+   "dataset": "hotpotqa",
+   "k0": 50,
+   "k1": 20,
+   "calibrator": "off",
+   "em": 0.8507165605095541
+  },
+  {
+   "dataset": "hotpotqa",
+   "k0": 50,
+   "k1": 40,
+   "calibrator": "off",
+   "em": 0.8696257961783439
+  },
+  {
+   "dataset": "hotpotqa",
+   "k0": 60,
+   "k1": 10,
+   "calibrator": "off",
+   "em": 0.8407643312101911
+  },
+  {
+   "dataset": "hotpotqa",
+   "k0": 40,
+   "k1": 30,
+   "calibrator": "off",
+   "em": 0.8550955414012739
+  },
+  {
+   "dataset": "2wiki",
+   "k0": 30,
+   "k1": 20,
+   "calibrator": "off",
+   "em": 0.9132976946207818
+  },
+  {
+   "dataset": "2wiki",
+   "k0": 50,
+   "k1": 10,
+   "calibrator": "off",
+   "em": 0.9079518877380555
+  },
+  {
+   "dataset": "2wiki",
+   "k0": 50,
+   "k1": 20,
+   "calibrator": "off",
+   "em": 0.920147009689275
+  },
+  {
+   "dataset": "2wiki",
+   "k0": 50,
+   "k1": 40,
+   "calibrator": "off",
+   "em": 0.9331774139659205
+  },
+  {
+   "dataset": "2wiki",
+   "k0": 60,
+   "k1": 10,
+   "calibrator": "off",
+   "em": 0.9111259605746742
+  },
+  {
+   "dataset": "2wiki",
+   "k0": 40,
+   "k1": 30,
+   "calibrator": "off",
+   "em": 0.9261610424323421
+  },
+  {
+   "dataset": "musique",
+   "k0": 30,
+   "k1": 20,
+   "calibrator": "off",
+   "em": 0.420997920997921
+  },
+  {
+   "dataset": "musique",
+   "k0": 50,
+   "k1": 10,
+   "calibrator": "off",
+   "em": 0.4412681912681913
+  },
+  {
+   "dataset": "musique",
+   "k0": 50,
+   "k1": 20,
+   "calibrator": "off",
+   "em": 0.4656964656964657
+  },
+  {
+   "dataset": "musique",
+   "k0": 50,
+   "k1": 40,
+   "calibrator": "off",
+   "em": 0.49272349272349275
+  },
+  {
+   "dataset": "musique",
+   "k0": 60,
+   "k1": 10,
+   "calibrator": "off",
+   "em": 0.4589397089397089
+  },
+  {
+   "dataset": "musique",
+   "k0": 40,
+   "k1": 30,
+   "calibrator": "off",
+   "em": 0.46153846153846156
+  }
+ ],
+ "feedback_construction_ms_by_k_doc": [
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 8,
+   "mean_ms": 13.389242065002236,
+   "n_questions": 200
+  },
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 16,
+   "mean_ms": 14.75171169500527,
+   "n_questions": 200
+  },
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 32,
+   "mean_ms": 24.316503329994248,
+   "n_questions": 200
+  },
+  {
+   "dataset": "hotpotqa",
+   "k_doc": 50,
+   "mean_ms": 32.00166343499404,
+   "n_questions": 200
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 8,
+   "mean_ms": 17.364025610015688,
+   "n_questions": 200
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 16,
+   "mean_ms": 17.584743014970172,
+   "n_questions": 200
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 32,
+   "mean_ms": 27.529073210009756,
+   "n_questions": 200
+  },
+  {
+   "dataset": "2wiki",
+   "k_doc": 50,
+   "mean_ms": 35.50742752001497,
+   "n_questions": 200
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 8,
+   "mean_ms": 12.995648245000666,
+   "n_questions": 200
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 16,
+   "mean_ms": 13.76705757498712,
+   "n_questions": 200
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 32,
+   "mean_ms": 21.621518984973136,
+   "n_questions": 200
+  },
+  {
+   "dataset": "musique",
+   "k_doc": 50,
+   "mean_ms": 28.821471675003068,
+   "n_questions": 200
+  }
+ ]
+}

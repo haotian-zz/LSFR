@@ -1,0 +1,214 @@
+{
+ "metric": "em70",
+ "unit": "fraction",
+ "split": "development",
+ "backbone": "BGE",
+ "k0": 50,
+ "k1": 20,
+ "records": [
+  {
+   "system": "Top-70",
+   "dataset": "hotpotqa",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.7643484132343011,
+   "pr20_partial": 0.10932475884244373,
+   "pr20_zero": 0.07738095238095238
+  },
+  {
+   "system": "Top-70",
+   "dataset": "2wiki",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.4600031806615776,
+   "pr20_partial": 0.03175519630484989,
+   "pr20_zero": 0.14285714285714285
+  },
+  {
+   "system": "Top-70",
+   "dataset": "musique",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.3620190318576748,
+   "pr20_partial": 0.08566666666666667,
+   "pr20_zero": 0.06690997566909976
+  },
+  {
+   "system": "Lead sentences",
+   "dataset": "hotpotqa",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.800270087778528,
+   "pr20_partial": 0.25187566988210075,
+   "pr20_zero": 0.10119047619047619
+  },
+  {
+   "system": "Lead sentences",
+   "dataset": "2wiki",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.5468352417302799,
+   "pr20_partial": 0.22329676674364896,
+   "pr20_zero": 0.05357142857142857
+  },
+  {
+   "system": "Lead sentences",
+   "dataset": "musique",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.39553165080678526,
+   "pr20_partial": 0.14222222222222222,
+   "pr20_zero": 0.060218978102189784
+  },
+  {
+   "system": "MMR",
+   "dataset": "hotpotqa",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.8037812288993923,
+   "pr20_partial": 0.2647374062165059,
+   "pr20_zero": 0.09523809523809523
+  },
+  {
+   "system": "MMR",
+   "dataset": "2wiki",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.5514472010178118,
+   "pr20_partial": 0.23039357197844496,
+   "pr20_zero": 0.08928571428571429
+  },
+  {
+   "system": "MMR",
+   "dataset": "musique",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.4067025237898221,
+   "pr20_partial": 0.16155555555555554,
+   "pr20_zero": 0.041970802919708027
+  },
+  {
+   "system": "Cross-encoder",
+   "dataset": "hotpotqa",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.8421336934503714,
+   "pr20_partial": 0.41639871382636656,
+   "pr20_zero": 0.14285714285714285
+  },
+  {
+   "system": "Cross-encoder",
+   "dataset": "2wiki",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.6296119592875318,
+   "pr20_partial": 0.3820486913010007,
+   "pr20_zero": 0.03571428571428571
+  },
+  {
+   "system": "Cross-encoder",
+   "dataset": "musique",
+   "calibration": false,
+   "n_seeds": 1,
+   "em70": 0.4240794373189905,
+   "pr20_partial": 0.20055555555555557,
+   "pr20_zero": 0.05961070559610705
+  },
+  {
+   "system": "EfficientRAG constructor",
+   "dataset": "hotpotqa",
+   "calibration": false,
+   "n_seeds": 3,
+   "em70": 0.85802385775377,
+   "pr20_partial": 0.4812433011789925,
+   "pr20_zero": 0.08730158730158728,
+   "em70_seed_std": 0.005719161413166962
+  },
+  {
+   "system": "EfficientRAG constructor",
+   "dataset": "2wiki",
+   "calibration": false,
+   "n_seeds": 3,
+   "em70": 0.6369009754028838,
+   "pr20_partial": 0.4275003207595587,
+   "pr20_zero": 0.11904761904761905,
+   "em70_seed_std": 0.07759810270008573
+  },
+  {
+   "system": "EfficientRAG constructor",
+   "dataset": "musique",
+   "calibration": false,
+   "n_seeds": 3,
+   "em70": 0.48903599503516754,
+   "pr20_partial": 0.31670370370370365,
+   "pr20_zero": 0.0746147607461476,
+   "em70_seed_std": 0.029232141882756617
+  },
+  {
+   "system": "Selector (ours)",
+   "dataset": "hotpotqa",
+   "calibration": false,
+   "n_seeds": 3,
+   "em70": 0.8620301598019356,
+   "pr20_partial": 0.4948195784208646,
+   "pr20_zero": 0.16071428571428573,
+   "em70_seed_std": 0.00022953047551619487
+  },
+  {
+   "system": "Selector (ours)",
+   "dataset": "2wiki",
+   "calibration": false,
+   "n_seeds": 3,
+   "em70": 0.6600402883799831,
+   "pr20_partial": 0.4490633820887862,
+   "pr20_zero": 0.1130952380952381,
+   "em70_seed_std": 0.001953512062413942
+  },
+  {
+   "system": "Selector (ours)",
+   "dataset": "musique",
+   "calibration": false,
+   "n_seeds": 3,
+   "em70": 0.42904426975589577,
+   "pr20_partial": 0.20688888888888887,
+   "pr20_zero": 0.05454176804541768,
+   "em70_seed_std": 0.001787543979701509
+  },
+  {
+   "system": "Full LSFR (selector + F_Delta)",
+   "dataset": "hotpotqa",
+   "calibration": true,
+   "n_seeds": 3,
+   "em70": 0.8742741390952059,
+   "em70_by_seed": {
+    "13": 0.8741390952059419,
+    "42": 0.8737339635381499,
+    "87": 0.874949358541526
+   }
+  },
+  {
+   "system": "Full LSFR (selector + F_Delta)",
+   "dataset": "2wiki",
+   "calibration": true,
+   "n_seeds": 3,
+   "em70": 0.7105863019508057,
+   "em70_by_seed": {
+    "13": 0.7138994910941476,
+    "42": 0.7082538167938931,
+    "87": 0.7096055979643766
+   }
+  },
+  {
+   "system": "Full LSFR (selector + F_Delta)",
+   "dataset": "musique",
+   "calibration": true,
+   "n_seeds": 3,
+   "em70": 0.4355261343262998,
+   "em70_by_seed": {
+    "13": 0.4298717418287133,
+    "42": 0.43442283822920974,
+    "87": 0.4422838229209764
+   }
+  }
+ ]
+}

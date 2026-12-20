@@ -1,0 +1,166 @@
+{
+ "unit": "fraction",
+ "split": "development",
+ "reranker": "bge-reranker-base",
+ "reader": "Qwen2.5-7B-Instruct",
+ "window": "top 10 after reranking, two slots reserved for C1",
+ "note": "multi-seed values are the mean of the per-seed values listed in *_by_seed",
+ "records": [
+  {
+   "system": "Top-70 (BGE)",
+   "dataset": "hotpotqa",
+   "n_questions": 7405,
+   "n_seeds": 1,
+   "em10": 0.7038487508440243,
+   "answer_f1": 0.5734082972312031
+  },
+  {
+   "system": "Top-70 (BGE)",
+   "dataset": "2wiki",
+   "n_questions": 12576,
+   "n_seeds": 1,
+   "em10": 0.38732506361323155,
+   "answer_f1": 0.40761265644614386
+  },
+  {
+   "system": "Top-70 (BGE)",
+   "dataset": "musique",
+   "n_questions": 2417,
+   "n_seeds": 1,
+   "em10": 0.20148944973107158,
+   "answer_f1": 0.25340110475734473
+  },
+  {
+   "system": "LSFR (BGE)",
+   "dataset": "hotpotqa",
+   "n_questions": 7405,
+   "n_seeds": 3,
+   "em10": 0.7773576412334009,
+   "em10_by_seed": {
+    "13": 0.7763673193787981,
+    "42": 0.7767724510465901,
+    "87": 0.7789331532748143
+   },
+   "answer_f1": 0.6056644748857513,
+   "answer_f1_by_seed": {
+    "13": 0.6034418723434849,
+    "42": 0.6079049536265,
+    "87": 0.6056465986872691
+   }
+  },
+  {
+   "system": "LSFR (BGE)",
+   "dataset": "2wiki",
+   "n_questions": 12576,
+   "n_seeds": 3,
+   "em10": 0.4632368532654792,
+   "em10_by_seed": {
+    "13": 0.4637404580152672,
+    "42": 0.46501272264631044,
+    "87": 0.46095737913486007
+   },
+   "answer_f1": 0.4477500672386185,
+   "answer_f1_by_seed": {
+    "13": 0.4472319395000885,
+    "42": 0.4481391726296107,
+    "87": 0.44787908958615613
+   }
+  },
+  {
+   "system": "LSFR (BGE)",
+   "dataset": "musique",
+   "n_questions": 2417,
+   "n_seeds": 3,
+   "em10": 0.22300372362432766,
+   "em10_by_seed": {
+    "13": 0.2196938353330575,
+    "42": 0.22217625155151013,
+    "87": 0.2271410839884154
+   },
+   "answer_f1": 0.2653287417753906,
+   "answer_f1_by_seed": {
+    "13": 0.2669950699749556,
+    "42": 0.2634917873648905,
+    "87": 0.2654993679863257
+   }
+  },
+  {
+   "system": "EfficientRAG",
+   "dataset": "hotpotqa",
+   "n_questions": 7405,
+   "n_seeds": 3,
+   "em10": 0.754670267837047,
+   "em10_by_seed": {
+    "13": 0.7523295070898042,
+    "42": 0.7592167454422687,
+    "87": 0.7524645509790682
+   },
+   "answer_f1": 0.601715221642392,
+   "answer_f1_by_seed": {
+    "13": 0.5999527675292551,
+    "42": 0.6044277055977161,
+    "87": 0.6007651918002047
+   }
+  },
+  {
+   "system": "EfficientRAG",
+   "dataset": "2wiki",
+   "n_questions": 12576,
+   "n_seeds": 3,
+   "em10": 0.4298664122137405,
+   "em10_by_seed": {
+    "13": 0.4080788804071247,
+    "42": 0.4457697201017812,
+    "87": 0.4357506361323155
+   },
+   "answer_f1": 0.426529497898325,
+   "answer_f1_by_seed": {
+    "13": 0.4192417463095753,
+    "42": 0.4311271358748935,
+    "87": 0.42921961151050636
+   }
+  },
+  {
+   "system": "EfficientRAG",
+   "dataset": "musique",
+   "n_questions": 2417,
+   "n_seeds": 3,
+   "em10": 0.2348641566680458,
+   "em10_by_seed": {
+    "13": 0.23541580471659082,
+    "42": 0.2428630533719487,
+    "87": 0.22631361191559785
+   },
+   "answer_f1": 0.26892912020737975,
+   "answer_f1_by_seed": {
+    "13": 0.26922612784081634,
+    "42": 0.2750487828587871,
+    "87": 0.2625124499225358
+   }
+  },
+  {
+   "system": "Search-R1",
+   "dataset": "hotpotqa",
+   "n_questions": 7405,
+   "n_seeds": 1,
+   "em10": 0.7673193787981094,
+   "answer_f1": 0.6158892096367299
+  },
+  {
+   "system": "Search-R1",
+   "dataset": "2wiki",
+   "n_questions": 12576,
+   "n_seeds": 1,
+   "em10": 0.49658078880407125,
+   "answer_f1": 0.4584834657254409
+  },
+  {
+   "system": "Search-R1",
+   "dataset": "musique",
+   "n_questions": 2417,
+   "n_seeds": 1,
+   "em10": 0.22589987587918908,
+   "answer_f1": 0.2517592738310914
+  }
+ ]
+}

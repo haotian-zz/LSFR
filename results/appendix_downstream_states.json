@@ -1,0 +1,157 @@
+{
+ "unit": "fraction",
+ "split": "development",
+ "interval": "95% paired bootstrap over gold connected components, 10,000 resamples, seed mean per question",
+ "records": [
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "hotpotqa",
+   "state": "complete",
+   "n_questions": 5455,
+   "point": 0.002776,
+   "ci_low": -0.002897,
+   "ci_high": 0.007577
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "hotpotqa",
+   "state": "partial",
+   "n_questions": 1866,
+   "point": 0.119557,
+   "ci_low": 0.104252,
+   "ci_high": 0.137772
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "hotpotqa",
+   "state": "zero",
+   "n_questions": 84,
+   "point": 0.007393,
+   "ci_low": -0.051881,
+   "ci_high": 0.051192
+  },
+  {
+   "contrast": "LSFR (BGE) - First 50 documents (BGE)",
+   "metric": "em10",
+   "dataset": "hotpotqa",
+   "state": "complete",
+   "n_questions": 5455,
+   "point": -0.020165,
+   "ci_low": -0.029131,
+   "ci_high": -0.014444
+  },
+  {
+   "contrast": "LSFR (BGE) - First 50 documents (BGE)",
+   "metric": "answer_f1",
+   "dataset": "hotpotqa",
+   "state": "complete",
+   "n_questions": 5455,
+   "point": -0.00813,
+   "ci_low": -0.014094,
+   "ci_high": -0.003426
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "2wiki",
+   "state": "complete",
+   "n_questions": 5592,
+   "point": 0.006954,
+   "ci_low": 0.001271,
+   "ci_high": 0.012511
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "2wiki",
+   "state": "partial",
+   "n_questions": 6928,
+   "point": 0.067366,
+   "ci_low": 0.059941,
+   "ci_high": 0.082451
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "2wiki",
+   "state": "zero",
+   "n_questions": 56,
+   "point": -0.014808,
+   "ci_low": -0.059002,
+   "ci_high": 0.006041
+  },
+  {
+   "contrast": "LSFR (BGE) - First 50 documents (BGE)",
+   "metric": "em10",
+   "dataset": "2wiki",
+   "state": "complete",
+   "n_questions": 5592,
+   "point": -0.029685,
+   "ci_low": -0.034329,
+   "ci_high": -0.02516
+  },
+  {
+   "contrast": "LSFR (BGE) - First 50 documents (BGE)",
+   "metric": "answer_f1",
+   "dataset": "2wiki",
+   "state": "complete",
+   "n_questions": 5592,
+   "point": -0.005066,
+   "ci_low": -0.01164,
+   "ci_high": 0.001403
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "musique",
+   "state": "complete",
+   "n_questions": 780,
+   "point": -0.001546,
+   "ci_low": -0.020441,
+   "ci_high": 0.017266
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "musique",
+   "state": "partial",
+   "n_questions": 1500,
+   "point": 0.019441,
+   "ci_low": 0.007979,
+   "ci_high": 0.032612
+  },
+  {
+   "contrast": "LSFR (BGE) - Top-70 (BGE)",
+   "metric": "answer_f1",
+   "dataset": "musique",
+   "state": "zero",
+   "n_questions": 137,
+   "point": 0.00638,
+   "ci_low": -0.016211,
+   "ci_high": 0.026614
+  },
+  {
+   "contrast": "LSFR (BGE) - First 50 documents (BGE)",
+   "metric": "em10",
+   "dataset": "musique",
+   "state": "complete",
+   "n_questions": 780,
+   "point": -0.058974,
+   "ci_low": -0.08042,
+   "ci_high": -0.038179
+  },
+  {
+   "contrast": "LSFR (BGE) - First 50 documents (BGE)",
+   "metric": "answer_f1",
+   "dataset": "musique",
+   "state": "complete",
+   "n_questions": 780,
+   "point": -0.012155,
+   "ci_low": -0.030438,
+   "ci_high": 0.005458
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "hotpotqa": {
+    "n_docs": 509115,
+    "n_sentences": 1891753,
+    "corpus_sha256": {
+      "documents": "33dc8eba3f86d8be11b3012a922a08f1a48d0b565bd1cde892bf0574495bafed",
+      "titles": "33d0af9cb9142748a5c105505f8336242d73cd34200be62a1da9cbbbd661fa9e",
+      "sentences_text": "5b5fbf3c7de2281a032ce6e862e00624934bb969a9161047c96844132d1c05f8",
+      "sentences_offsets": "7a57d664319afa0f40020657d126fd57e685c161739160290da0ad559246a236",
+      "sentence_idx": "4ce0190ddfa4c634e7cb35a72e0047e850489ca3c226b099404e2ff8648d3e33",
+      "doc_start": "ad1f20c31307a870058ea5de1d73c95a5355ff1c1fe8545052c13c09b3e1a5c4"
+    },
+    "splits": {
+      "dev": {
+        "n": 7405,
+        "sha256": "8f1a1b80b352ff578988c4dfb320f44dc7c08c5e4d4b86ef132598271a0adb00"
+      },
+      "train": {
+        "n": 45219,
+        "sha256": "7524190a7e669efb4f88c22c7ccf2b4a9bfe25075504377f171859bd0559b7ca"
+      },
+      "validation": {
+        "n": 5024,
+        "sha256": "ac37af662a8ec321ee36658367f3c573d09b334c2ca1df0262737528347e1ced"
+      }
+    }
+  },
+  "2wiki": {
+    "n_docs": 384778,
+    "n_sentences": 1338526,
+    "corpus_sha256": {
+      "documents": "07c33bb039f6d8c667c81d6acaa8bca5a959e4626cb0838f9afc33ba8faf52af",
+      "titles": "18ed8df1826c19f0c38a79e5391d56a65658abc67cbdbd8b08930a8e2cbaade5",
+      "sentences_text": "1213a7fe35b59e6d8c020283d12afe63d6c21660f7f6dbbe57b1741b42411e15",
+      "sentences_offsets": "bbe67fe3cae7d4a2ee01b292f819cd2ed24fbe870f0544d80f847fec6ba10520",
+      "sentence_idx": "83aac682e56f82d532e6bd3d87e4d65225df6fb4673c6846402a452b486c6d6f",
+      "doc_start": "a46baa03a7fc8b1860f92e653d2d1f79b093871ebacfc81bcb9cebff5e6ddfd6"
+    },
+    "splits": {
+      "dev": {
+        "n": 12576,
+        "sha256": "9e52db907bdc70f2499c81393c0d6d4f46269c8912f7dced1f457e8e5a86dd03"
+      },
+      "train": {
+        "n": 53888,
+        "sha256": "43c1d77c952e3945eb34b9e245075d0962ca68c182874ba7b176a8af634db445"
+      },
+      "validation": {
+        "n": 5986,
+        "sha256": "5951d3e2f43cae61ac9c00c8fb72ac35deff66534076ebc95b192f870943c750"
+      }
+    }
+  },
+  "musique": {
+    "n_docs": 101962,
+    "n_sentences": 349266,
+    "corpus_sha256": {
+      "documents": "29bab8034546a86336accd23c6917f1b632b2d34ccc565f95b90631c05e654e9",
+      "titles": "163d8928a58f49b92668f3d5828829ee65366ea19c166c3f7e6d8836502a1870",
+      "sentences_text": "e6d6519b2d77405f695b225ed6009031d2d0c860f57df123d64c3ed735bf05f2",
+      "sentences_offsets": "1907dd9c6fd402acf086da7a6a5de8d7fcecf9798523f5d99e049292ec061024",
+      "sentence_idx": "9df7918edc2ea398ca25e8ede30607ea69a1d7e39900b3d74baa623d24864383",
+      "doc_start": "ee3e33b894caa421a893413ba64675dd4d0b577414dd68d2e4438507ff3e6f86"
+    },
+    "splits": {
+      "dev": {
+        "n": 2417,
+        "sha256": "1bcbb020348e991415b7f299c594c83d906afd861727cf9edaef2e52120485ec"
+      },
+      "train": {
+        "n": 18014,
+        "sha256": "808a7e1ed4b3cc203b39031d3f2f890a4f14671d1e03bcea2a486cfad88751d6"
+      },
+      "validation": {
+        "n": 1924,
+        "sha256": "0db029a5be240866709a6002f527bd1f336c6c775ea465fef60bc4a8175494a2"
+      }
+    }
+  }
+}

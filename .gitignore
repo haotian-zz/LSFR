@@ -1,0 +1,8 @@
+/workspace/
+/data/
+/outputs/
+/checkpoints/**/*.safetensors
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv*/

@@ -1,0 +1,162 @@
+{
+ "unit": "fraction",
+ "split": "development",
+ "backbone": "BGE",
+ "interval": "paired bootstrap over gold connected components, 10,000 resamples; bonferroni_family_size 1 means an unadjusted 95% interval",
+ "records": [
+  {
+   "contrast": "Selector - MMR",
+   "dataset": "hotpotqa",
+   "metric": "em70",
+   "point": 0.058249,
+   "ci_low": 0.044335,
+   "ci_high": 0.0767,
+   "bonferroni_family_size": 6,
+   "n_questions": 7405,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - MMR",
+   "dataset": "2wiki",
+   "metric": "em70",
+   "point": 0.108593,
+   "ci_low": 0.093296,
+   "ci_high": 0.127076,
+   "bonferroni_family_size": 6,
+   "n_questions": 12576,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - MMR",
+   "dataset": "musique",
+   "metric": "em70",
+   "point": 0.022342,
+   "ci_low": 0.005305,
+   "ci_high": 0.040373,
+   "bonferroni_family_size": 6,
+   "n_questions": 2417,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - Cross-encoder",
+   "dataset": "hotpotqa",
+   "metric": "em70",
+   "point": 0.019896466351564168,
+   "ci_low": 0.010755199769909723,
+   "ci_high": 0.03313284215676606,
+   "bonferroni_family_size": 5,
+   "n_questions": 7405,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - Cross-encoder",
+   "dataset": "2wiki",
+   "metric": "em70",
+   "point": 0.03042832909245141,
+   "ci_low": 0.024580471405664682,
+   "ci_high": 0.037183225925046595,
+   "bonferroni_family_size": 5,
+   "n_questions": 12576,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - Cross-encoder",
+   "dataset": "musique",
+   "metric": "em70",
+   "point": 0.004964832436905209,
+   "ci_low": -0.011540901602611049,
+   "ci_high": 0.021742731710567877,
+   "bonferroni_family_size": 5,
+   "n_questions": 2417,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - Supporting-fact selector",
+   "dataset": "hotpotqa",
+   "metric": "em70",
+   "point": 0.013459374296646454,
+   "ci_low": 0.007619739178591055,
+   "ci_high": 0.02150747744097347,
+   "bonferroni_family_size": 5,
+   "n_questions": 7405,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - Supporting-fact selector",
+   "dataset": "2wiki",
+   "metric": "em70",
+   "point": 0.013756361323155386,
+   "ci_low": 0.009769968124564992,
+   "ci_high": 0.018036553166683622,
+   "bonferroni_family_size": 5,
+   "n_questions": 12576,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - EfficientRAG constructor",
+   "dataset": "hotpotqa",
+   "metric": "em70",
+   "point": 0.004006302048165655,
+   "ci_low": -0.002062157746222232,
+   "ci_high": 0.011476626103604918,
+   "bonferroni_family_size": 1,
+   "n_questions": 7405,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - EfficientRAG constructor",
+   "dataset": "2wiki",
+   "metric": "em70",
+   "point": 0.02313931297709937,
+   "ci_low": -0.03276099814458516,
+   "ci_high": 0.07916453847619433,
+   "bonferroni_family_size": 1,
+   "n_questions": 12576,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Selector - EfficientRAG constructor",
+   "dataset": "musique",
+   "metric": "em70",
+   "point": -0.059991725279271824,
+   "ci_low": -0.0840792073838311,
+   "ci_high": -0.036276191828195754,
+   "bonferroni_family_size": 1,
+   "n_questions": 2417,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Calibrator positives M_q - G_q",
+   "dataset": "hotpotqa",
+   "metric": "em70",
+   "point": 0.00063,
+   "ci_low": -0.002432,
+   "ci_high": 0.003739,
+   "bonferroni_family_size": 6,
+   "n_questions": 7405,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Calibrator positives M_q - G_q",
+   "dataset": "2wiki",
+   "metric": "em70",
+   "point": 0.001272,
+   "ci_low": -0.002126,
+   "ci_high": 0.004271,
+   "bonferroni_family_size": 6,
+   "n_questions": 12576,
+   "n_boot": 10000
+  },
+  {
+   "contrast": "Calibrator positives M_q - G_q",
+   "dataset": "musique",
+   "metric": "em70",
+   "point": -0.001379,
+   "ci_low": -0.007707,
+   "ci_high": 0.004206,
+   "bonferroni_family_size": 6,
+   "n_questions": 2417,
+   "n_boot": 10000
+  }
+ ]
+}
