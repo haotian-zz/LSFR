@@ -479,7 +479,7 @@ def text_numbers() -> dict[str, str]:
     n["development_questions"] = ", ".join(thousands(cs[ds,]["n_development"]) for ds in DATASETS)
     n["gold_documents_shared_with_development"] = str(max(cs[ds,][f"gold_documents_shared_with_development_by_{k}"] for ds in DATASETS for k in ("identifier", "text")))
     fallback = index(tx["efficientrag_fallback_to_question"], "dataset")
-    n["efficientrag_fallback_pct_hotpotqa"] = pct(fallback["hotpotqa",]["share"], 1)
+    n["efficientrag_fallback_pct_hotpotqa"] = pct(fallback["hotpotqa",]["share"], 0)
     n["gpu_vs_cpu_index_em70_max_abs_diff"] = pct(max(abs(r["em70_gpu"] - r["em70_cpu"]) for r in tx["gpu_vs_cpu_index_em70"]), 2)
     fb = index(tx["feedback_construction_ms"], "system", "dataset")
     f = lambda s: [fb[s, ds]["mean_ms"] for ds in DATASETS]

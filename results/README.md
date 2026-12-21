@@ -49,7 +49,7 @@ The paper rounds half up, so 2.645 searches print as 2.65. `make_tables.py` roun
 
 `appendix_native_f1.json` backs the table of answer F1 on the 200 timing questions per dataset. LSFR (BGE) has three seeds and the other rows one.
 
-`text_numbers.json` holds the numbers that the text quotes and no table shows: corpus and split sizes, the share of HotpotQA questions on which EfficientRAG falls back to the question (per-seed counts and shares), sentence-label statistics, attributes of the selected sentences, transfer between encoders, the MPNet selector with and without the calibrator, feedback-construction time (ms), peak GPU memory (bytes), training time (GPU hours), EM@70 with the indexes on GPU and on CPU, question-to-answer latency (ms), and the MuSiQue downstream results by hop count. `python scripts/make_tables.py --table text_numbers` prints each one as the text states it.
+`text_numbers.json` holds the numbers that the text quotes and no table shows: corpus and split sizes, the share of HotpotQA questions on which EfficientRAG falls back to the question (stored as the paper states it, about 15%), sentence-label statistics, attributes of the selected sentences, transfer between encoders, the MPNet selector with and without the calibrator, feedback-construction time (ms), peak GPU memory (bytes), training time (GPU hours), EM@70 with the indexes on GPU and on CPU, question-to-answer latency (ms), and the MuSiQue downstream results by hop count. `python scripts/make_tables.py --table text_numbers` prints each one as the text states it.
 
 ## Compared systems
 

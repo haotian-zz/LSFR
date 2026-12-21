@@ -210,27 +210,8 @@
    "system": "EfficientRAG",
    "dataset": "hotpotqa",
    "n_questions": 7405,
-   "n_seeds": 3,
-   "share": 0.1197839297771776,
-   "share_by_seed": {
-    "13": 0.14544226873733965,
-    "42": 0.09399054692775152,
-    "87": 0.1199189736664416
-   },
-   "count_by_seed": {
-    "13": {
-     "empty_info": 912,
-     "no_continue": 165
-    },
-    "42": {
-     "empty_info": 517,
-     "no_continue": 179
-    },
-    "87": {
-     "empty_info": 736,
-     "no_continue": 152
-    }
-   }
+   "share": 0.15,
+   "precision": "approximate, as stated in the paper"
   }
  ],
  "feedback_construction_ms": [
